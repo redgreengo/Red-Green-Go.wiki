@@ -9,8 +9,8 @@ Red-Green-Go! is a board-game-inspired coaching activity, designed to introduce 
 Working in pairs, players move their counters around the board to follow the key steps in the red-green-green TDD cycle as they work through a small but real example.  "Community chest" style cards provide guidance on what tests to write and on key refactoring strategies for whenever players are stuck.  QR-codes and links lead to pages in this wiki, giving more detailed explanations plus pointers to further resources and examples, for those who need a little extra help to keep moving forward with the example.
 
 
-For a quick introduction to how the game works, check out our [https://drive.google.com/folderview?id=0Byd9pooCjyasUjk1QXRUWDFWTFU&usp=sharing animated overview].
+For a quick introduction to how the game works, check out our [animated overview] (https://drive.google.com/folderview?id=0Byd9pooCjyasUjk1QXRUWDFWTFU&usp=sharing).
 
-Please find the project folders for Eclipse and Netbeans [https://drive.google.com/folderview?id=0Byd9pooCjyaseVpjU3BPZGozV1k&usp=sharing here].
+Please find the project folders for Eclipse and Netbeans [here](https://drive.google.com/folderview?id=0Byd9pooCjyaseVpjU3BPZGozV1k&usp=sharing).
 
-The game was designed by [http://borizanoff.tumblr.com Martin Borizanov], [http://www.cs.man.ac.uk/~embury Suzanne Embury] and [http://www.cs.man.ac.uk/~jayc Caroline Jay], of the School of Computer Science, University of Manchester, as a teaching resource for use on our [http://studentnet.cs.manchester.ac.uk/ugt/COMP33711 undergraduate] and [http://studentnet.cs.manchester.ac.uk/pgt/COMP61542/syllabus postgraduate] course units on agile software engineering.  It is publicly distributed under the Creative Commons licence.
+The game was designed by [Martin Borizanov](http://borizanoff.tumblr.com), [Suzanne Embury](http://www.cs.man.ac.uk/~embury)  and [Caroline Jay](http://www.cs.man.ac.uk/~jayc), of the School of Computer Science, University of Manchester, as a teaching resource for use on our [undergraduate](http://studentnet.cs.manchester.ac.uk/ugt/COMP33711) and [postgraduate](http://studentnet.cs.manchester.ac.uk/pgt/COMP61542/syllabus) course units on agile software engineering.  It is publicly distributed under the Creative Commons licence.
