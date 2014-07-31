@@ -1,0 +1,12 @@
+# Test Card 4
+_Write test cases at the boundaries of the different types of behaviour that you need to support._
+
+We can reuse lots of conventional testing wisdom in TDD, especially in terms of guidelines about which tests it is useful to write and which not.  Boundary Value Analysis is a long-established technique for designing test cases, and it can be directly applied in TDD.
+
+In Boundary Value Analysis, we make sure that we write test cases that use values at the key boundary points of the domain that a particular input parameter can accept.  For example, a program that works out a person's birthdate given their current age and the current date takes two input parameters (the age, of type Integer, and the current date, of type Date).  We can split the set of Integer's into ranges, which have different characteristics when used to represent an age for this program.  All negative numbers describe an invalid age, for example, while values over 130 are higher than the age of the oldest known living human, and so are also invalid.
+
+Boundary Value Analysis says we should write tests that make use of values at the boundaries of these ranges.  In this case, the boundaries for the "age" parameter are: 0, -1 and 130, 131.  If we were working on code that expected only to be asked to calculate the age for adults (defined, perhaps, as being aged 18 or over) then we would have another boundary at 18, and would want to write tests with age 17 and 18.
+
+This technique was originally proposed to help us catch logical errors in our programs, on the grounds that programmers are more likely to make errors at the places where the behaviour of the program changes.  A very common type of error for example is the "off-by-one" error, which causes a program to get the boundary point for some behaviour wrong by +1 or -1.  A typical example is in the termination condition of a loop, where (for instance) a termination condition of "i < z" has been written, when "i =< z" was intended.  A good coverage of tests at these boundary points can help to identify these off-by-one errors, plus other mistakes at the key boundaries.
+
+In TDD, we hope to avoid making such errors by fitting our code tightly to the tests in the first place.  But Boundary Value Analysis is still very useful to us, as it tells us the places where different behaviours are needed, and therefore where there is the scope to write tests that might not be handled by the current production code (and therefore might fail).
