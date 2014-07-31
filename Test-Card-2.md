@@ -1,4 +1,4 @@
-# Test Card 1
+# Test Card 2
 _Choose the simplest 'Happy Path' case for your first test_
 
 The first test is an important one in TDD, because in writing it, and then making it pass, we make our initial design decisions about the code we are going to write.  This maxim advises you to choose a test that is both very simple and a 'happy path' test.  Let's look at each of these in turn.
