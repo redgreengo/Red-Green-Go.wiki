@@ -1,4 +1,4 @@
-# Refactor Card 8
+# Refactoring Card 1
 
 _If you're not sure whether a particular refactoring will improve things, then leave it.  Later test cases may make the benefits clearer._
 
