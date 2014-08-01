@@ -1,4 +1,4 @@
-# Refactor Card 2 
+# Refactoring Card 3  
 
 _Replace if-statements describing how to process 0, 1, 2 and 3 items with a loop showing how to process N items._
 
