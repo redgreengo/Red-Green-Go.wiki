@@ -1,0 +1,14 @@
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)]
+(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)]
+(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)]
+(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)]
+(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)]
+(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)]
+(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)]
+(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
