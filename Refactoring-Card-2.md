@@ -1,4 +1,4 @@
-# Refactor Card 1
+# Refactoring Card 2
 
 _Use helper methods with descriptive names to wrap low-level code, so that your code reads as much like natural language as possible._
 
