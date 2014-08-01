@@ -1,4 +1,4 @@
-# Refactor Card 7 
+# Refactoring Card 7 
 
 _It's mandatory to look for refactoring opportunities in each red-green-green cycle.  It is not mandatory to actually refactor.  Do so only when the benefits are clear._
 
