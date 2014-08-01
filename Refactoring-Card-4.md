@@ -1,4 +1,4 @@
-# Refactor Card 4
+# Refactoring Card 4
 _Remember that test code is code, too, and should also be refactored to keep the design clean._
 
 In the excitement of getting tests to pass, and of writing beautifully readable code that gets tests to pass, it is all too easy to forget that our test code needs refactoring, too.  Test code is likely to be the first code that new members of the team look at, as well as being the first target when requirements change or when bugs are found.  Keeping test code up to date when the design of the system changes is another major task, that can eat up resources if test code quality slips.  Our test suites are our specification for the system we are building, and so it is important that they should be as readable, as elegant and as concise a description of that specification as we can make them in the time available.
