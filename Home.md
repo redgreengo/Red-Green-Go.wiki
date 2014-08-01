@@ -4,9 +4,7 @@
 
 ![Banner](https://github.com/redgreengo/Red-Green-Go/blob/master/images/RGG_Banner.jpg)
 
-<br /><br />
-[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/code_gcards.jpg)]
-(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1) ![](https://github.com/redgreengo/Red-Green-Go/blob/master/images/test_gcards.jpg)
+
 
 Red-Green-Go! is a board-game-inspired coaching activity, designed to introduce the agile practices of test-driven development and ping-pong pairing.  The aim is to allow learners to experience the flow of the TDD style of development on a small but real example, in a short amount of time, without needing lots of guidance and hand-holding.
 
@@ -14,6 +12,13 @@ Working in pairs, players move their counters around the board to follow the key
 
 
 For a quick introduction to how the game works, check out our [animated overview] (https://drive.google.com/folderview?id=0Byd9pooCjyasUjk1QXRUWDFWTFU&usp=sharing).
+
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/code_gcards.jpg)]
+(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/test_gcards.jpg)]
+(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)]
+(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
 
 Please find the project folders for Eclipse and Netbeans [here](https://drive.google.com/folderview?id=0Byd9pooCjyaseVpjU3BPZGozV1k&usp=sharing).
 
