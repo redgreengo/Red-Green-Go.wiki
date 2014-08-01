@@ -1,4 +1,4 @@
-## Refactor Card 3
+# Refactoring Card 4
 
 _Embedding literal values in your production code is a form of technical debt.  Define key literals as constants to make their meaning explicit._
 
