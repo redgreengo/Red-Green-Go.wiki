@@ -6,7 +6,7 @@
 (https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Card-3)
 [![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards/refactoring_gcard_4.jpg)]
 (https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Card-4)
-[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcardsrefactoring_gcard_5.jpg)]
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards/refactoring_gcard_5.jpg)]
 (https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Card-5)
 [![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards/refactoring_gcard_6.jpg)]
 (https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Card-6)
