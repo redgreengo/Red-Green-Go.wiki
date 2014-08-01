@@ -1,4 +1,4 @@
-# Refactor Card 9 
+# Refactoring Card 6 
 
 _Duplicated code can indicate a missing design concept.  Keep code readable and flexible by wrapping and removing duplicated code using helper methods._
 
