@@ -11,7 +11,7 @@
 
 [Code Guidance Cards](https://github.com/redgreengo/Red-Green-Go/wiki/Code-Guidance-Cards)
 * [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
-* [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
+* [C-2 Hardcode the Expected Result](https://github.com/redgreengo/Red-Green-Go/wiki/C-2)
 * [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
 * [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
 * [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
