@@ -19,7 +19,7 @@
 [Refactoring Guidance Cards](https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Guidance-Cards)
 * [R-1 Helper Methods](https://github.com/redgreengo/Red-Green-Go/wiki/R-1)
 * [R-2 Create Constants](https://github.com/redgreengo/Red-Green-Go/wiki/R-2)
-* [R-3 Refactor When Clear Benefit](https://github.com/redgreengo/Red-Green-Go/wiki/R-3)
+* [R-3 Refactor When Beneficial](https://github.com/redgreengo/Red-Green-Go/wiki/R-3)
 * [R-4 Refactor Test Code Too](https://github.com/redgreengo/Red-Green-Go/wiki/R-4)
 * [R-5 Duplicated Code](https://github.com/redgreengo/Red-Green-Go/wiki/R-5)
 * [R-6 Refactoring Not Mandatory](https://github.com/redgreengo/Red-Green-Go/wiki/R-6)
