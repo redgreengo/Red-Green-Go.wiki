@@ -6,6 +6,8 @@
 * [T-3 Assertion First](https://github.com/redgreengo/Red-Green-Go/wiki/T-3)
 * [T-4 Test Case Method Names](https://github.com/redgreengo/Red-Green-Go/wiki/T-4)
 * [T-5 Use Boundary Values](https://github.com/redgreengo/Red-Green-Go/wiki/T-5)
+* [T-6 Finish Feature Groups](https://github.com/redgreengo/Red-Green-Go/wiki/T-6)
+
 * [Test Card 2](https://github.com/redgreengo/Red-Green-Go/wiki/Test-Card-2)
 * [Test Card 3](https://github.com/redgreengo/Red-Green-Go/wiki/Test-Card-3)
 * [Test Card 4](https://github.com/redgreengo/Red-Green-Go/wiki/Test-Card-4)
