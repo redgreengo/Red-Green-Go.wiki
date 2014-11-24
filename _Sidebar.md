@@ -10,6 +10,11 @@
 * [T-7 Sad Path Tests](https://github.com/redgreengo/Red-Green-Go/wiki/T-7)
 
 [Code Guidance Cards](https://github.com/redgreengo/Red-Green-Go/wiki/Code-Guidance-Cards)
+* [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
+* [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
+* [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
+* [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
+* [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
 * [Code Card 1](https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
 * [Code Card 2](https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-2)
 * [Code Card 3](https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-3)
