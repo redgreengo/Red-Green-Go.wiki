@@ -11,13 +11,10 @@
 
 [Code Guidance Cards](https://github.com/redgreengo/Red-Green-Go/wiki/Code-Guidance-Cards)
 * [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
-* [C-2 Hardcode the Expected Result](https://github.com/redgreengo/Red-Green-Go/wiki/C-2)
-* [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
-* [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
-* [C-1 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-1)
-* [Code Card 1](https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-1)
-* [Code Card 2](https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-2)
-* [Code Card 3](https://github.com/redgreengo/Red-Green-Go/wiki/Code-Card-3)
+* [C-2 Hardcode the Result](https://github.com/redgreengo/Red-Green-Go/wiki/C-2)
+* [C-3 Use If-Statements](https://github.com/redgreengo/Red-Green-Go/wiki/C-3)
+* [C-4 Generalise Existing Code](https://github.com/redgreengo/Red-Green-Go/wiki/C-4)
+* [C-5 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-5)
 
 [Refactoring Guidance Cards](https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Guidance-Cards)
 * [Refactoring Card 1](https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Card-1)
