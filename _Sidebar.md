@@ -25,7 +25,7 @@
 * [R-6 Refactoring Not Mandatory](https://github.com/redgreengo/Red-Green-Go/wiki/R-6)
 * [R-7 Rewrite Constants](https://github.com/redgreengo/Red-Green-Go/wiki/R-7)
 * [R-8 Wait Till Benefits Clear](https://github.com/redgreengo/Red-Green-Go/wiki/R-8)
-* [R-9 Helper Methods](https://github.com/redgreengo/Red-Green-Go/wiki/R-9)
+* [R-9 Generalise to Loop](https://github.com/redgreengo/Red-Green-Go/wiki/R-9)
 * [R-10 Helper Methods](https://github.com/redgreengo/Red-Green-Go/wiki/R-10)
 * [Refactoring Card 1](https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Card-1)
 * [Refactoring Card 2](https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Card-2)
