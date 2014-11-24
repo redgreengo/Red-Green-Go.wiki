@@ -1,7 +1,8 @@
 [Red-Green-Go!](https://github.com/redgreengo/Red-Green-Go/wiki)
 
 [Test Guidance Cards](https://github.com/redgreengo/Red-Green-Go/wiki/Test-Guidance-Cards)
-* [T-1 Simplest Happy Path](https://github.com/redgreengo/Red-Green-Go/wiki/T-1)
+* [T-1 Simplest Happy Path Test](https://github.com/redgreengo/Red-Green-Go/wiki/T-1)
+* [T-2 Simplest Next Test](https://github.com/redgreengo/Red-Green-Go/wiki/T-2)
 * [Test Card 2](https://github.com/redgreengo/Red-Green-Go/wiki/Test-Card-2)
 * [Test Card 3](https://github.com/redgreengo/Red-Green-Go/wiki/Test-Card-3)
 * [Test Card 4](https://github.com/redgreengo/Red-Green-Go/wiki/Test-Card-4)
