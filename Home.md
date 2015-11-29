@@ -5,7 +5,7 @@ Red-Green-Go! is a board-game-inspired coaching activity, designed to introduce 
 Working in pairs, players move their counters around the board to follow the key steps in the red-green-green TDD cycle as they work through a small but real example.  "Community chest" style cards provide guidance on what tests to write and on key refactoring strategies for whenever players are stuck.  QR-codes and links lead to pages in this wiki, giving more detailed explanations plus pointers to further resources and examples, for those who need a little extra help to keep moving forward with the example.
 
 
-For a quick introduction to how the game works, check out our [animated overview] (https://drive.google.com/folderview?id=0Byd9pooCjyasUjk1QXRUWDFWTFU&usp=sharing).
+For a quick introduction to how the game works, check out our [animated overview] (https://youtu.be/HmYYKTvjY44).
 
 [![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/code_gcards.jpg)]
 (https://github.com/redgreengo/Red-Green-Go/wiki/Code-Guidance-Cards)
