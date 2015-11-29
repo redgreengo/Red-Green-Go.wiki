@@ -1,5 +1,9 @@
 [Red-Green-Go!](https://github.com/redgreengo/Red-Green-Go/wiki)
 
+[Scenarios](https://github.com/redgreengo/Red-Green-Go/wiki/Scenarios)
+* [Roman Numeral Converter Scenario](https://github.com/redgreengo/Red-Green-Go/wiki/RomanNumeralConverter)
+* [Soldiers on Parade Scenario](https://github.com/redgreengo/Red-Green-Go/wiki/SoldiersOnParade)
+
 [Test Guidance Cards](https://github.com/redgreengo/Red-Green-Go/wiki/Test-Guidance-Cards)
 * [T-1 Simplest Happy Path Test](https://github.com/redgreengo/Red-Green-Go/wiki/T-1)
 * [T-2 Simplest Next Test](https://github.com/redgreengo/Red-Green-Go/wiki/T-2)
