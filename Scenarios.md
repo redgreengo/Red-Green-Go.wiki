@@ -1,9 +1,3 @@
-# Roman Numerals Converter Scenario
+Red-Green-Go! can be played while working on your own programming task.  You'll need some blank index cards on which to write the test cases as you think of them, but all the guidance cards are applicable to any programming problem that could reasonably tackled using TDD.
 
-This simple TDD scenario asks you to create a single method on a single class, to convert numbers represented using arabic numerals into the equivalent number using roman numerals.
-
-The [Scenario Instructions]() are available.
-
-Eclipse project/NetBeans project...
-
-
+We have also prepared several graded scenarios that you can work through, using Red-Green-Go!, to cement your understanding of the basic concepts of TDD.  See the side-bar for links to the currently available scenarios.
