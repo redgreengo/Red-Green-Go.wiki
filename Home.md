@@ -14,6 +14,4 @@ For a quick introduction to how the game works, check out our [animated overview
 [![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)]
 (https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Guidance-Cards)
 
-Please find the project folders for Eclipse and Netbeans [here](https://drive.google.com/folderview?id=0Byd9pooCjyaseVpjU3BPZGozV1k&usp=sharing).
-
 The game was designed by [Martin Borizanov](http://borizanoff.tumblr.com), [Suzanne Embury](http://www.cs.man.ac.uk/~embury)  and [Caroline Jay](http://www.cs.man.ac.uk/~jayc), of the School of Computer Science, University of Manchester, as a teaching resource for use on our [undergraduate](http://studentnet.cs.manchester.ac.uk/ugt/COMP33711) and [postgraduate](http://studentnet.cs.manchester.ac.uk/pgt/COMP61542/syllabus) course units on agile software engineering.  It is publicly distributed under the Creative Commons licence.
