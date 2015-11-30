@@ -20,9 +20,19 @@ Numerals may, in some cases, have a smaller numeral placed to their left, in whi
 Combinations of all these rules are allowed, e.g. CDLXIX = 469.
 
 
+## Starting Point
+
+To get you started on this scenario quickly, we've set up a project with a basic design for the production code class that performs the conversion, and a template test case with "???" placeholders to indicate where you should add in literal values to complete the test.
+
+To use it, clone the Red-Green-Go! repository:
+
+    git clone https://github.com/redgreengo/Red-Green-Go.git
+
+and import the `roman-numerals-converter` project into your IDE.  (It is an Eclipse project, but can be imported into other IDEs, too.)
 
 
+## Full Worked Scenario
 
+To help you if you got stuck at any point with this example, or if you are just curious to compare your solution with ours, we've provided a description of the full worked scenario, and the design decisions we made along the way:
 
-Eclipse project/NetBeans project...
-
+* [Roman Numerals Converter Worked Scenario](https://github.com/redgreengo/Red-Green-Go/blob/master/docs/tddWorkedExampleRomanNumeralsV4.pdf)
