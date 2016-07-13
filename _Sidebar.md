@@ -18,7 +18,7 @@
 * [C-2 Hardcode the Result](https://github.com/redgreengo/Red-Green-Go/wiki/C-2)
 * [C-3 Use If-Statements](https://github.com/redgreengo/Red-Green-Go/wiki/C-3)
 * [C-4 Generalise Existing Code](https://github.com/redgreengo/Red-Green-Go/wiki/C-4)
-* [C-5 Simplest Implementation](https://github.com/redgreengo/Red-Green-Go/wiki/C-5)
+* [C-5 Keep Distinct Code Separate](https://github.com/redgreengo/Red-Green-Go/wiki/C-5)
 
 [Refactoring Guidance Cards](https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Guidance-Cards)
 * [R-1 Helper Methods](https://github.com/redgreengo/Red-Green-Go/wiki/R-1)
