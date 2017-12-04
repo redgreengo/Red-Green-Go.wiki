@@ -1,6 +1,6 @@
 # Soldiers On Parade Scenario
 
-This simple TDD scenario asks you to create a public and a private method on a single class, to solve a simple puzzle.
+This simple TDD scenario asks you to create a public and a private method on a single class, to solve a simple puzzle.  It shows how we can use TDD to help us code a recursive method that finds a fixpoint as its stopping point.
 
 
 ## Scenario Instructions
