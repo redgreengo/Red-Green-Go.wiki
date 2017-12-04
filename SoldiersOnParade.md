@@ -24,6 +24,12 @@ The program outputs a list of integers.  Each integer at position i in the list 
 
 ## Starting Point
 
-Start by defining a test class to hold your first test.  You can ask your IDE to generate stubs for the production classes and methods you reference in your test case, to make sure your test code compiles.
+To get you started on this scenario quickly, we've set up a project with a basic design for the production code class that performs the conversion, and a template test class with an example test case.
+
+To use it, clone the Red-Green-Go! repository:
+
+    git clone https://github.com/redgreengo/Red-Green-Go.git
+
+and import the soldiers-on-parade project into your IDE. (It is an Eclipse project, but can be imported into other IDEs, too.)
 
 
