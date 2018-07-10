@@ -5,13 +5,10 @@ Red-Green-Go! is a board-game-inspired coaching activity, designed to introduce 
 Working in pairs, players move their counters around the board to follow the key steps in the red-green-green TDD cycle as they work through a small but real example.  "Community chest" style cards provide guidance on what tests to write and on key refactoring strategies for whenever players are stuck.  QR-codes and links lead to pages in this wiki, giving more detailed explanations plus pointers to further resources and examples, for those who need a little extra help to keep moving forward with the example.
 
 
-For a quick introduction to how the game works, check out our [animated overview] (https://youtu.be/HmYYKTvjY44).
+For a quick introduction to how the game works, check out our [animated overview](https://youtu.be/HmYYKTvjY44).
 
-[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/code_gcards.jpg)]
-(https://github.com/redgreengo/Red-Green-Go/wiki/Code-Guidance-Cards)
-[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/test_gcards.jpg)]
-(https://github.com/redgreengo/Red-Green-Go/wiki/Test-Guidance-Cards)
-[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)]
-(https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Guidance-Cards)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/code_gcards.jpg)](https://github.com/redgreengo/Red-Green-Go/wiki/Code-Guidance-Cards)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/test_gcards.jpg)](https://github.com/redgreengo/Red-Green-Go/wiki/Test-Guidance-Cards)
+[![image](https://github.com/redgreengo/Red-Green-Go/blob/master/images/refactoring_gcards.jpg)](https://github.com/redgreengo/Red-Green-Go/wiki/Refactoring-Guidance-Cards)
 
-The game was designed by [Martin Borizanov](https://uk.linkedin.com/in/martin-borizanov-4a578743), [Suzanne Embury](http://www.cs.man.ac.uk/~embury)  and [Caroline Jay](http://www.cs.man.ac.uk/~jayc), of the School of Computer Science, University of Manchester, as a teaching resource for use on our [undergraduate](http://studentnet.cs.manchester.ac.uk/ugt/COMP33711) and [postgraduate](http://studentnet.cs.manchester.ac.uk/pgt/COMP61542/syllabus) course units on agile software engineering.  It is publicly distributed under the Creative Commons licence.
+The game was designed by [Martin Borizanov](https://uk.linkedin.com/in/martin-borizanov-4a578743), [Suzanne Embury](http://www.cs.man.ac.uk/~embury) and [Caroline Jay](http://www.cs.man.ac.uk/~jayc), of the School of Computer Science, University of Manchester, as a teaching resource for use on our [undergraduate](http://studentnet.cs.manchester.ac.uk/ugt/COMP33711) and [postgraduate](http://studentnet.cs.manchester.ac.uk/pgt/COMP61542/syllabus) course units on agile software engineering.  It is publicly distributed under the Creative Commons licence.
