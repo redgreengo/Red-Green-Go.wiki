@@ -1,6 +1,6 @@
 # Fizz Buzz Scenario
 
-*To be completed*
+_To be completed_
 
 This simple TDD scenario asks you to create a single method on a single class, to enumerate the sequence of responses required to play the game "Fizz Buzz".  It gives an example of using TDD to explore a well-defined set of inputs and outputs, and demonstrates how refactoring is used in TDD to increase generality of the solution.
 
