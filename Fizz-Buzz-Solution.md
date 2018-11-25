@@ -1,0 +1,847 @@
+Part of [[Red-Green-Go!]] 
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+Step 1:
+<div class="mw-collapsible-content">
+
+<source lang="java">
+package test1;
+
+import afterTest1.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+public class FizzBuzzTests {
+
+    @Test
+    public void shouldConvertOneToItself(){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(1),is("1"));
+    }
+}
+</source>
+
+----
+<source lang="java">
+package afterTest1;
+public class FizzBuzz {
+
+    public String ConvertNumberToText(int i) {
+        return "1";
+    }
+}
+
+</source>
+
+</div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+Step 2:
+<div class="mw-collapsible-content">
+	<source lang="java">
+package test2;
+import afterTest2.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+public class FizzBuzzTests {
+
+	@Test
+	public void shouldConvertOneToItself(){
+		FizzBuzz fb = new FizzBuzz();
+		assertThat(fb.ConvertNumberToText(1),is("1"));
+	}
+
+	@Test
+	public void shouldConvertTwoToItself(){
+		FizzBuzz fb = new FizzBuzz();
+		assertThat(fb.ConvertNumberToText(2),is("2"));
+	}
+}
+
+</source>
+
+---- 
+
+<source lang="java">
+package afterTest2;
+
+public class FizzBuzz {
+
+	public String ConvertNumberToText(int number) {
+		if(number == 2)
+			return "2";
+		return "1";
+	}
+}
+	</source>
+</div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+Step 3:
+<div class="mw-collapsible-content">
+	<source lang="java">
+package test3;
+import afterTest3.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+public class FizzBuzzTests {
+
+    @Test
+    public void shouldConvertOneToItself(){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(1),is("1"));
+    }
+
+    @Test
+    public void shouldConvertTwoToItself(){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(2),is("2"));
+    }
+
+    @Test
+    public void shouldConvertThreeToFizz(){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(3),is("Fizz"));
+    }
+}
+
+</source>
+	
+---- 
+	
+<source lang="java">
+package afterTest3;
+
+public class FizzBuzz {
+
+    public String ConvertNumberToText(int number) {
+        if(number == 3)
+            return "Fizz";
+        if(number == 2)
+            return "2";
+        return "1";
+    }
+}
+
+	</source>
+</div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+Step 4:
+<div class="mw-collapsible-content">
+<source lang="java">
+package test4;
+
+import afterTest4.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+public class FizzBuzzTests {
+
+    @Test
+    public void shouldConvertOneToItself(){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(1),is("1"));
+    }
+
+    @Test
+    public void shouldConvertTwoToItself(){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(2),is("2"));
+    }
+
+    @Test
+    public void shouldConvertThreeToFizz(){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(3),is("Fizz"));
+    }
+
+    @Test
+    public void shouldConvertFourToItself(){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(4),is("4"));
+    }
+
+    @Test
+    public void shouldConvertSevenToItself(){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(7),is("7"));
+    }
+
+    @Test
+    public void shouldConvertEightToItself(){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(8),is("8"));
+    }
+}
+
+</source>
+
+----
+
+<source lang="java">
+package test4.refactored;
+
+import afterTest4.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+public class FizzBuzzTests {
+
+    @Test
+    public void shouldConvertOneToItself(){
+        assertFizzBuzzConversion(1,"1");
+    }
+
+    @Test
+    public void shouldConvertTwoToItself(){
+        assertFizzBuzzConversion(2,"2");
+    }
+
+    @Test
+    public void shouldConvertThreeToFizz(){
+        assertFizzBuzzConversion(3,"Fizz");
+    }
+
+    @Test
+    public void shouldConvertFourToItself(){
+        assertFizzBuzzConversion(4,"4");
+    }
+
+    @Test
+    public void shouldConvertSevenToItself(){
+        assertFizzBuzzConversion(7,"7");
+    }
+
+    @Test
+    public void shouldConvertEightToItself(){
+        assertFizzBuzzConversion(8,"8");
+    }
+
+    private void assertFizzBuzzConversion(int number, String text){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(number),is(text));
+    }
+}
+
+</source>
+
+----
+
+<source lang="java">
+package afterTest4;
+
+public class FizzBuzz {
+
+    public String ConvertNumberToText(int number) {
+        if(number == 3)
+            return "Fizz";
+        return Integer.toString(number);
+    }
+}
+
+	</source>
+</div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+Step5:
+<div class="mw-collapsible-content">
+	<source lang="java">
+package test5;
+
+import afterTest5.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+public class FizzBuzzTests {
+
+    @Test
+    public void shouldConvertOneToItself(){
+        assertFizzBuzzConversion(1,"1");
+    }
+
+    @Test
+    public void shouldConvertTwoToItself(){
+        assertFizzBuzzConversion(2, "2");
+    }
+
+    @Test
+    public void shouldConvertThreeToFizz(){
+        assertFizzBuzzConversion(3, "Fizz");
+    }
+
+    @Test
+    public void shouldConvertFourToItself(){
+        assertFizzBuzzConversion(4,"4");
+    }
+
+    @Test
+    public void shouldConvertSevenToItself(){
+        assertFizzBuzzConversion(7, "7");
+    }
+
+    @Test
+    public void shouldConvertEightToItself(){
+        assertFizzBuzzConversion(8,"8");
+    }
+
+    @Test
+    public void shouldConvertSixToFizz(){
+        assertFizzBuzzConversion(6,"Fizz");
+    }
+
+    private void assertFizzBuzzConversion(int number, String text){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(number),is(text));
+    }
+}
+
+</source>
+	
+----
+	
+<source lang="java">
+	
+package afterTest5;
+
+public class FizzBuzz {
+
+    public String ConvertNumberToText(int number) {
+        if(number == 3 || number == 6)
+            return "Fizz";
+        return Integer.toString(number);
+    }
+}
+	
+	</source></div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+Step6:
+<div class="mw-collapsible-content">
+	<source lang="java">
+package test6;
+
+import afterTest6.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+/**
+ * Created with IntelliJ IDEA.
+ * Author: Martin Borizanov
+ * Date: 7/19/14
+ */
+public class FizzBuzzTests {
+
+    @Test
+    public void shouldConvertOneToItself(){
+        assertFizzBuzzConversion(1,"1");
+    }
+
+    @Test
+    public void shouldConvertTwoToItself(){
+        assertFizzBuzzConversion(2, "2");
+    }
+
+    @Test
+    public void shouldConvertThreeToFizz(){
+        assertFizzBuzzConversion(3, "Fizz");
+    }
+
+    @Test
+    public void shouldConvertFourToItself(){
+        assertFizzBuzzConversion(4,"4");
+    }
+
+    @Test
+    public void shouldConvertSevenToItself(){
+        assertFizzBuzzConversion(7, "7");
+    }
+
+    @Test
+    public void shouldConvertEightToItself(){
+        assertFizzBuzzConversion(8,"8");
+    }
+
+    @Test
+    public void shouldConvertSixToFizz(){
+        assertFizzBuzzConversion(6,"Fizz");
+    }
+
+    @Test
+    public void shouldConvertNineToFizz(){
+        assertFizzBuzzConversion(9,"Fizz");
+    }
+
+    @Test
+    public void shouldConvert33ToFizz(){
+        assertFizzBuzzConversion(33,"Fizz");
+    }
+
+    private void assertFizzBuzzConversion(int number, String text){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(number),is(text));
+    }
+}
+	
+</source>
+	
+----
+	
+<source lang="java">
+package afterTest6;
+
+public class FizzBuzz {
+
+    public String ConvertNumberToText(int number) {
+        if(number % 3 == 0)
+            return "Fizz";
+        return Integer.toString(number);
+    }
+}	
+	</source></div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+Step7:
+<div class="mw-collapsible-content">
+	<source lang="java">
+package test7;
+
+import afterTest7.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+/**
+ * Created with IntelliJ IDEA.
+ * Author: Martin Borizanov
+ * Date: 7/19/14
+ */
+public class FizzBuzzTests {
+
+    @Test
+    public void shouldConvertOneToItself(){
+        assertFizzBuzzConversion(1,"1");
+    }
+
+    @Test
+    public void shouldConvertTwoToItself(){
+        assertFizzBuzzConversion(2, "2");
+    }
+
+    @Test
+    public void shouldConvertThreeToFizz(){
+        assertFizzBuzzConversion(3, "Fizz");
+    }
+
+    @Test
+    public void shouldConvertFourToItself(){
+        assertFizzBuzzConversion(4,"4");
+    }
+
+    @Test
+    public void shouldConvertSevenToItself(){
+        assertFizzBuzzConversion(7, "7");
+    }
+
+    @Test
+    public void shouldConvertEightToItself(){
+        assertFizzBuzzConversion(8,"8");
+    }
+
+    @Test
+    public void shouldConvertSixToFizz(){
+        assertFizzBuzzConversion(6,"Fizz");
+    }
+
+    @Test
+    public void shouldConvertNineToFizz(){
+        assertFizzBuzzConversion(9,"Fizz");
+    }
+
+    @Test
+    public void shouldConvert33ToFizz(){
+        assertFizzBuzzConversion(33,"Fizz");
+    }
+
+    @Test
+    public void shouldConvertFiveToBuzz(){
+        assertFizzBuzzConversion(5,"Buzz");
+    }
+
+    private void assertFizzBuzzConversion(int number, String text){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(number),is(text));
+    }
+}
+	
+</source>
+	
+----
+	
+<source lang="java">
+package afterTest7;
+
+public class FizzBuzz {
+
+    public String ConvertNumberToText(int number) {
+        if(number == 5 ){
+            return "Buzz";
+        }
+        if(number % 3 == 0)
+            return "Fizz";
+        return Integer.toString(number);
+    }
+}
+	
+	</source></div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+Step 8:
+<div class="mw-collapsible-content">
+<source lang="java">
+package test8;
+
+import afterTest8.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+public class FizzBuzzTests {
+
+    @Test
+    public void shouldConvertOneToItself(){
+        assertFizzBuzzConversion(1,"1");
+    }
+
+    @Test
+    public void shouldConvertTwoToItself(){
+        assertFizzBuzzConversion(2, "2");
+    }
+
+    @Test
+    public void shouldConvertThreeToFizz(){
+        assertFizzBuzzConversion(3, "Fizz");
+    }
+
+    @Test
+    public void shouldConvertFourToItself(){
+        assertFizzBuzzConversion(4,"4");
+    }
+
+    @Test
+    public void shouldConvertSevenToItself(){
+        assertFizzBuzzConversion(7, "7");
+    }
+
+    @Test
+    public void shouldConvertEightToItself(){
+        assertFizzBuzzConversion(8,"8");
+    }
+
+    @Test
+    public void shouldConvertSixToFizz(){
+        assertFizzBuzzConversion(6,"Fizz");
+    }
+
+    @Test
+    public void shouldConvertNineToFizz(){
+        assertFizzBuzzConversion(9,"Fizz");
+    }
+
+    @Test
+    public void shouldConvert33ToFizz(){
+        assertFizzBuzzConversion(33,"Fizz");
+    }
+
+    @Test
+    public void shouldConvertFiveToBuzz(){
+        assertFizzBuzzConversion(5,"Buzz");
+    }
+
+    @Test
+    public void shouldConvertTenToBuzz(){
+        assertFizzBuzzConversion(10,"Buzz");
+    }
+
+    @Test
+    public void shouldConvertTwentyToBuzz(){
+        assertFizzBuzzConversion(20,"Buzz");
+    }
+
+    private void assertFizzBuzzConversion(int number, String text){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(number),is(text));
+    }
+}
+
+</source>
+	
+----
+	
+<source lang="java">
+package afterTest8;
+
+public class FizzBuzz {
+
+    public String ConvertNumberToText(int number) {
+        if(number % 5 == 0){
+            return "Buzz";
+        }
+        if(number % 3 == 0)
+            return "Fizz";
+        return Integer.toString(number);
+    }
+}
+</source></div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+Step 9:
+<div class="mw-collapsible-content">
+<source lang="java">
+package test9;
+
+import afterTest9.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+public class FizzBuzzTests {
+
+    @Test
+    public void shouldConvertOneToItself(){
+        assertFizzBuzzConversion(1,"1");
+    }
+
+    @Test
+    public void shouldConvertTwoToItself(){
+        assertFizzBuzzConversion(2, "2");
+    }
+
+    @Test
+    public void shouldConvertThreeToFizz(){
+        assertFizzBuzzConversion(3, "Fizz");
+    }
+
+    @Test
+    public void shouldConvertFourToItself(){
+        assertFizzBuzzConversion(4,"4");
+    }
+
+    @Test
+    public void shouldConvertSevenToItself(){
+        assertFizzBuzzConversion(7, "7");
+    }
+
+    @Test
+    public void shouldConvertEightToItself(){
+        assertFizzBuzzConversion(8,"8");
+    }
+
+    @Test
+    public void shouldConvertSixToFizz(){
+        assertFizzBuzzConversion(6,"Fizz");
+    }
+
+    @Test
+    public void shouldConvertNineToFizz(){
+        assertFizzBuzzConversion(9,"Fizz");
+    }
+
+    @Test
+    public void shouldConvert33ToFizz(){
+        assertFizzBuzzConversion(33,"Fizz");
+    }
+
+    @Test
+    public void shouldConvertFiveToBuzz(){
+        assertFizzBuzzConversion(5,"Buzz");
+    }
+
+    @Test
+    public void shouldConvertTenToBuzz(){
+        assertFizzBuzzConversion(10,"Buzz");
+    }
+
+    @Test
+    public void shouldConvertTwentyToBuzz(){
+        assertFizzBuzzConversion(20,"Buzz");
+    }
+
+    @Test
+    public void shouldConvertFifteenToFizzBuzz(){
+        assertFizzBuzzConversion(15,"FizzBuzz");
+    }
+
+    private void assertFizzBuzzConversion(int number, String text){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(number),is(text));
+    }
+}
+
+</source>
+	
+----
+	
+<source lang="java">
+package afterTest9;
+
+public class FizzBuzz {
+
+    public String ConvertNumberToText(int number) {
+        if(number==15) return "FizzBuzz";
+        if(number % 5 == 0) return "Buzz";
+        if(number % 3 == 0) return "Fizz";
+        return Integer.toString(number);
+    }
+}
+</source></div>
+</div>
+
+<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
+Step 10:
+<div class="mw-collapsible-content">
+<source lang="java">
+package test10;
+
+import afterTest10.FizzBuzz;
+import org.junit.Test;
+
+import static org.hamcrest.CoreMatchers.is;
+import static org.junit.Assert.assertThat;
+
+public class FizzBuzzTests {
+
+    @Test
+    public void shouldConvertOneToItself(){
+        assertFizzBuzzConversion(1,"1");
+    }
+
+    @Test
+    public void shouldConvertTwoToItself(){
+        assertFizzBuzzConversion(2, "2");
+    }
+
+    @Test
+    public void shouldConvertThreeToFizz(){
+        assertFizzBuzzConversion(3, "Fizz");
+    }
+
+    @Test
+    public void shouldConvertFourToItself(){
+        assertFizzBuzzConversion(4,"4");
+    }
+
+    @Test
+    public void shouldConvertSevenToItself(){
+        assertFizzBuzzConversion(7, "7");
+    }
+
+    @Test
+    public void shouldConvertEightToItself(){
+        assertFizzBuzzConversion(8,"8");
+    }
+
+    @Test
+    public void shouldConvertSixToFizz(){
+        assertFizzBuzzConversion(6,"Fizz");
+    }
+
+    @Test
+    public void shouldConvertNineToFizz(){
+        assertFizzBuzzConversion(9,"Fizz");
+    }
+
+    @Test
+    public void shouldConvert33ToFizz(){
+        assertFizzBuzzConversion(33,"Fizz");
+    }
+
+    @Test
+    public void shouldConvertFiveToBuzz(){
+        assertFizzBuzzConversion(5,"Buzz");
+    }
+
+    @Test
+    public void shouldConvertTenToBuzz(){
+        assertFizzBuzzConversion(10,"Buzz");
+    }
+
+    @Test
+    public void shouldConvertTwentyToBuzz(){
+        assertFizzBuzzConversion(20,"Buzz");
+    }
+
+    @Test
+    public void shouldConvertFifteenToFizzBuzz(){
+        assertFizzBuzzConversion(15,"FizzBuzz");
+    }
+
+    @Test
+    public void shouldConvertThirtyToFizzBuzz(){
+        assertFizzBuzzConversion(30,"FizzBuzz");
+    }
+
+    @Test
+    public void shouldConvertFortyFiveToFizzBuzz(){
+        assertFizzBuzzConversion(45,"FizzBuzz");
+    }
+
+    private void assertFizzBuzzConversion(int number, String text){
+        FizzBuzz fb = new FizzBuzz();
+        assertThat(fb.ConvertNumberToText(number),is(text));
+    }
+}
+
+</source>
+	
+----
+	
+<source lang="java">
+package afterTest10;
+
+public class FizzBuzz {
+    private String fizzBuzzResult;
+
+    public String ConvertNumberToText(int number) {
+        fizzBuzzResult = new String();
+        if(number % 3 == 0)
+        {
+            fizzBuzzResult = fizzBuzzResult  + "Fizz";
+        }
+        if(number % 5 == 0) {
+            fizzBuzzResult = fizzBuzzResult + "Buzz";
+        }
+        if(fizzBuzzResult.isEmpty()) {
+            fizzBuzzResult = String.valueOf(number);
+        }
+        return fizzBuzzResult;
+    }
+}
+</source></div>
+</div>
