@@ -35,4 +35,4 @@ and import the `fizz-buzz' project into your IDE.  (It is an Eclipse project, bu
 
 To help you if you got stuck at any point with this example, or if you are just curious to compare your solution with ours, we've provided a description of the full worked scenario, and the design decisions we made along the way:
 
-* [Fizz Buzz Worked Scenario]
+* [Fizz Buzz Full Worked Scenario]
