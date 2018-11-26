@@ -8,6 +8,8 @@ This simple TDD scenario asks you to create a single method on a single class, t
 
 Your team is implementing the Fizz Buzz game.  Code is needed to compute the correct sequence of responses when playing the game, so that the players' responses can be verified.
 
+Specifically, you are asked to write a method that takes an integer as it's single argument, and returns the correct response for that position in the sequence, according to the rules of Fizz Buzz.
+
 ## The Fizz Buzz Game
 
 Fizz Buzz is played by 2 or more players.  The first player says the number "1", and subsequent players must say the number that immediately follows the number spoken by the preceding player, except in the following cases:
@@ -26,7 +28,7 @@ To use it, clone the Red-Green-Go! repository:
 
     git clone https://github.com/redgreengo/Red-Green-Go.git
 
-and import the `fizz-buzz` project into your IDE.  (It is an Eclipse project, but can be imported into other IDEs, too.)
+and import the `fizz-buzz' project into your IDE.  (It is an Eclipse project, but can be imported into other IDEs, too.)
 
 
 ## Full Worked Scenario
