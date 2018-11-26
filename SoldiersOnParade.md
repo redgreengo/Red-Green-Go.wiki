@@ -30,6 +30,6 @@ To use it, clone the Red-Green-Go! repository:
 
     git clone https://github.com/redgreengo/Red-Green-Go.git
 
-and import the soldiers-on-parade project into your IDE. (It is an Eclipse project, but can be imported into other IDEs, too.)
+and import the `soldiers-on-parade' project into your IDE. (It is an Eclipse project, but can be imported into other IDEs, too.)
 
 
