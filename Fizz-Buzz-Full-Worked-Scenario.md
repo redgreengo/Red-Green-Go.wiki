@@ -16,9 +16,9 @@ The first step is to write a failing test for the Fizz Buzz game problem.  We us
     public class FizzBuzzTest {
     
         @Test
-        public void shouldConvertOneToItself() {
+        public void shouldSayOneIfSpeakingFirst() {
             FizzBuzz fb = new FizzBuzz();
-            assertThat(fb.correctResponseAtPosition(1), is("1"));
+            assertThat(fb.correctResponseFor(1), is("1"));
         }
     
     }
@@ -36,7 +36,7 @@ The next step is to make the test we have just written pass.  Since we are using
     
     public class FizzBuzz {
     
-        public String correctResponseAtPosition(int i) {
+        public String correctResponseFor(int i) {
             return "1";
         }
     
@@ -59,19 +59,17 @@ At the end of each TDD cycle, we examine the code written so far (both productio
     public class FizzBuzzTests {
     
         @Test
-	public void shouldConvertOneToItself(){
+	public void shouldSayOneIfSpeakingFirst(){
 		FizzBuzz fb = new FizzBuzz();
-		assertThat(fb.ConvertNumberToText(1),is("1"));
+		assertThat(fb.correctResponseFor(1),is("1"));
 	}
 
 	@Test
-	public void shouldConvertTwoToItself(){
+	public void shouldSayTwoIfSpeakingSecond(){
 		FizzBuzz fb = new FizzBuzz();
-		assertThat(fb.ConvertNumberToText(2),is("2"));
+		assertThat(fb.correctResponseFor(2),is("2"));
 	}
-}
-
-</source>
+    }
 
 ---- 
 
