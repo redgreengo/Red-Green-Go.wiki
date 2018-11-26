@@ -2,13 +2,12 @@
 
 This scenario takes you through one possible way of coding a solution to the Fizz Buzz problem, using TDD.
 
-## TDD Cycle 1: Test
+## TDD Cycle 1: Test Step
 
 The first step is to write a failing test for the Fizz Buzz game problem.  We usually try to start with a simple "happy path" test.  Since we want our code to work with integers greater than 0 (and less than MAXINT), we will start by converting the number 1 into the correct response for the first player of a Fizz Buzz game.
 
-    package test1;
+    package uk.ac.manchester.cs.comp33711.fizzbuzz;
     
-    import afterTest1.FizzBuzz;
     import org.junit.Test;
     
     import static org.hamcrest.CoreMatchers.is;
@@ -21,23 +20,29 @@ The first step is to write a failing test for the Fizz Buzz game problem.  We us
             FizzBuzz fb = new FizzBuzz();
             assertThat(fb.correctResponseAtPosition(1), is("1"));
         }
+    
     }
 
-----
+Of course, this code will not compile until the required stub class and method definitions have been created (ideally, using the "quick fix" feature of the IDE used for development).  This allows us to execute the test suite, and to see the red bar that indicates that we have indeed written a failing test.
 
-<source lang="java">
-package afterTest1;
-public class FizzBuzz {
+We can't move on from this stage until we have seen the red JUnit bar that indicates that our new test fails when the test suite is run.
 
-    public String ConvertNumberToText(int i) {
-        return "1";
+
+## TDD Cycle 1: Coding Step
+
+The next step is to make the test we have just written pass.  Since we are using TDD, we need to achieve this with the simplest possible code change, even if this means the quality of the code takes a dip.  In this case, the simplest solution is simply to return the string value expected by the test.
+
+    package uk.ac.manchester.cs.comp33711.fizzbuzz;
+    
+    public class FizzBuzz {
+    
+        public String correctResponseAtPosition(int i) {
+            return "1";
+        }
+    
     }
-}
 
-</source>
-
-</div>
-</div>
+## TDD Cycle 1: Refactoring Step
 
 <div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
 Step 2:
