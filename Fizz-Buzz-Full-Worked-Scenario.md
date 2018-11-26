@@ -1,28 +1,30 @@
-Part of [[Red-Green-Go!]] 
-<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
-Step 1:
-<div class="mw-collapsible-content">
+# Fizz Buzz Full Worked Scenario
 
-<source lang="java">
-package test1;
+This scenario takes you through one possible way of coding a solution to the Fizz Buzz problem, using TDD.
 
-import afterTest1.FizzBuzz;
-import org.junit.Test;
+## TDD Cycle 1: Test
 
-import static org.hamcrest.CoreMatchers.is;
-import static org.junit.Assert.assertThat;
+The first step is to write a failing test for the Fizz Buzz game problem.  We usually try to start with a simple "happy path" test.  Since we want our code to work with integers greater than 0 (and less than MAXINT), we will start by converting the number 1 into the correct response for the first player of a Fizz Buzz game.
 
-public class FizzBuzzTests {
-
-    @Test
-    public void shouldConvertOneToItself(){
-        FizzBuzz fb = new FizzBuzz();
-        assertThat(fb.ConvertNumberToText(1),is("1"));
+    package test1;
+    
+    import afterTest1.FizzBuzz;
+    import org.junit.Test;
+    
+    import static org.hamcrest.CoreMatchers.is;
+    import static org.junit.Assert.assertThat;
+    
+    public class FizzBuzzTest {
+    
+        @Test
+        public void shouldConvertOneToItself() {
+            FizzBuzz fb = new FizzBuzz();
+            assertThat(fb.correctResponseAtPosition(1), is("1"));
+        }
     }
-}
-</source>
 
 ----
+
 <source lang="java">
 package afterTest1;
 public class FizzBuzz {
