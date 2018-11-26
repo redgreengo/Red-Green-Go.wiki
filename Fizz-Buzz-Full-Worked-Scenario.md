@@ -44,20 +44,21 @@ The next step is to make the test we have just written pass.  Since we are using
 
 ## TDD Cycle 1: Refactoring Step
 
-<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
-Step 2:
-<div class="mw-collapsible-content">
-	<source lang="java">
-package test2;
-import afterTest2.FizzBuzz;
-import org.junit.Test;
+At the end of each TDD cycle, we examine the code written so far (both production code and test code) to check whether there are any design smells that we should address.  In this case, as is common in the early TDD stages, there are not many options for code improvement.  There is a literal string embedded in the code, which may need to be turned into a constant, but the need for this is not yet clear.  We will wait to perform any refactorings until we have fleshed out more of the code through TDD.
 
-import static org.hamcrest.CoreMatchers.is;
-import static org.junit.Assert.assertThat;
 
-public class FizzBuzzTests {
+## TDD Cycle 2: Test Step
 
-	@Test
+    package test2;
+    import afterTest2.FizzBuzz;
+    import org.junit.Test;
+    
+    import static org.hamcrest.CoreMatchers.is;
+    import static org.junit.Assert.assertThat;
+    
+    public class FizzBuzzTests {
+    
+        @Test
 	public void shouldConvertOneToItself(){
 		FizzBuzz fb = new FizzBuzz();
 		assertThat(fb.ConvertNumberToText(1),is("1"));
