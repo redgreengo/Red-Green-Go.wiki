@@ -1,5 +1,3 @@
-# Fizz Buzz Full Worked Scenario
-
 This scenario takes you through one possible way of coding a solution to the Fizz Buzz problem, using TDD.
 
 ## TDD Cycle 1: Test Step
